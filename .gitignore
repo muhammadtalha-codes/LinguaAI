@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+
+# Environment Variables
+.env
+Backend/.env
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
