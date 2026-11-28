@@ -10,7 +10,7 @@
 (() => {
   'use strict';
 
-  const API_BASE = 'http://localhost:3001/api';
+  const API_BASE = 'https://linguaai-pink.vercel.app/api';
   const DEBOUNCE_MS = 650;
   const CHUNK_SIZE = 3500; // Max characters per chunk for safe document translation
 
